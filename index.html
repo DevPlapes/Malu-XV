@@ -1,0 +1,323 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Malu XV Anos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  /* Layout: convite editorial alinhado à esquerda. "Malu" em itálico enorme, "XV" vazado,
+     faixa de informações, consulta de convidado e área restrita da família. Visual preto e rosé,
+     em linha com o traje da festa. */
+  :root {
+    --ink: #0a0a0a;
+    --surface: #141414;
+    --line: #2a2a2a;
+    --text: #f5f5f5;
+    --muted: #a3a3a3;
+    --accent: #ffffff;
+    --accent-dim: #8a8a8a;
+    --ok: #ffffff;
+    --no: #a8a8a8;
+    --gold: #cdaa6b;
+    --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+    --body: "Jost", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .hero { padding-block: 56px 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.18em; margin: 0; line-height: 0.88; font-weight: 500; }
+  .title .name { font-family: var(--display); font-style: italic; font-size: clamp(5rem, 22vw, 12rem); letter-spacing: -0.02em; }
+  .title .xv { font-family: var(--display); font-weight: 700; font-size: clamp(5rem, 22vw, 12rem); color: transparent; -webkit-text-stroke: 1.5px var(--accent); letter-spacing: 0.02em; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; margin-top: 40px; align-items: end; }
+  .invite { margin: 0; font-size: 1.12rem; max-width: 38ch; color: var(--text); }
+  .invite + .invite { margin-top: 14px; color: var(--muted); }
+
+  .count { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--accent-dim); }
+  .count div { padding: 14px 0 0; }
+  .count b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(2rem, 6vw, 3rem); line-height: 1; font-variant-numeric: tabular-nums; }
+  .count span { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+  .count-note { grid-column: 1 / -1; margin: 0; padding-top: 14px; color: var(--muted); font-size: 0.9rem; }
+
+  .info { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 32px; padding-block: 44px; border-bottom: 1px solid var(--line); }
+  .info h2 { font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin: 0 0 10px; }
+  .info p { margin: 0; min-width: 0; }
+  .info .big { font-family: var(--display); font-size: 1.6rem; line-height: 1.2; }
+  .info .small { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
+
+  .section { padding-block: 52px; border-bottom: 1px solid var(--line); }
+  .section h2 { font-family: var(--display); font-weight: 500; font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.1; margin: 0 0 8px; text-wrap: balance; }
+  .section .lead { margin: 0 0 24px; color: var(--muted); max-width: 52ch; }
+
+  .search { display: flex; flex-wrap: wrap; gap: 12px; max-width: 560px; }
+  .search label { flex: 1 0 100%; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  input[type="text"], input[type="password"] {
+    flex: 1 1 240px; min-width: 0; font: inherit; color: var(--text); background: var(--surface);
+    border: 1px solid var(--line); border-radius: 4px; padding: 13px 14px;
+  }
+  input::placeholder { color: #777777; }
+  button { font: inherit; cursor: pointer; }
+  .btn { background: var(--accent); color: #0a0a0a; border: 0; border-radius: 4px; padding: 13px 22px; font-weight: 500; }
+  .btn:hover { background: #d9d9d9; }
+
+  .results { margin: 24px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; max-width: 560px; }
+  .res { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+  .res .who { min-width: 0; }
+  .res .who b { font-weight: 500; font-size: 1.05rem; overflow-wrap: anywhere; }
+  .res .who small { display: block; color: var(--muted); font-size: 0.82rem; }
+  .pill { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+  .pill.ok { color: var(--ok); }
+  .pill.no { color: var(--no); border-style: dashed; }
+  .msg { margin: 20px 0 0; max-width: 560px; color: var(--muted); }
+
+  .admin-form { display: flex; flex-wrap: wrap; gap: 12px; max-width: 480px; }
+  .admin-form input { flex: 1 1 200px; }
+  .err { color: var(--no); margin: 12px 0 0; min-height: 1.4em; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px; margin-bottom: 36px; }
+  .stat b { display: block; font-family: var(--display); font-weight: 500; font-size: 2.8rem; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  .stat.yes b { color: var(--ok); }
+  .stat.nope b { color: var(--no); }
+
+  .bars { display: grid; gap: 12px; margin-bottom: 40px; max-width: 640px; }
+  .bar { display: grid; grid-template-columns: 110px minmax(0, 1fr) 70px; align-items: center; gap: 12px; font-size: 0.92rem; }
+  .bar .track { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .bar .fill { height: 100%; background: var(--accent); }
+  .bar em { font-style: normal; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+
+  .tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 18px; }
+  .tools input { flex: 1 1 220px; max-width: 320px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: 0.88rem; }
+  .chip[aria-pressed="true"] { background: var(--accent); color: #0a0a0a; border-color: var(--accent); }
+  .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .list li { min-width: 0; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-size: 0.95rem; }
+  .list li small { display: block; color: var(--muted); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .list li.absent b { color: var(--no); text-decoration: line-through; text-decoration-color: rgba(168,168,168,0.7); }
+  .list b { font-weight: 400; overflow-wrap: anywhere; }
+  .note { color: var(--muted); font-size: 0.92rem; max-width: 62ch; margin: 18px 0 0; }
+
+  .foot { padding-block: 40px 56px; color: var(--muted); font-size: 0.9rem; }
+
+  /* Confirmação de presença */
+  a.btn { display: inline-block; text-decoration: none; }
+  .btn-lg { padding: 16px 34px; font-size: 1.02rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  .rsvp-note { margin: 22px 0 0; max-width: 52ch; padding-left: 16px; border-left: 1px solid var(--accent-dim); color: var(--muted); font-size: 0.95rem; }
+
+  /* Flores em contorno dourado */
+  .spray, .divider svg, .mini { color: var(--gold); }
+  .spray { position: absolute; height: auto; pointer-events: none; }
+  .hero { position: relative; overflow: hidden; }
+  .hero > :not(.spray) { position: relative; z-index: 1; }
+  .hero-spray { top: -8px; right: 0; width: clamp(110px, 26vw, 280px); }
+  .divider { display: flex; justify-content: center; padding-block: 8px; border-bottom: 1px solid var(--line); }
+  .divider svg { width: min(100%, 520px); height: auto; }
+  .mini { width: 30px; height: 30px; display: block; margin-bottom: 14px; }
+  .curtain { overflow: hidden; }
+  .curtain .spray { width: min(96%, 380px); animation: fade 1.8s ease 0.3s both; }
+  .curtain.l .spray { top: 0; left: 0; transform: scaleX(-1); }
+  .curtain.r .spray { bottom: 0; right: 0; transform: scaleY(-1); }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  body.opened .hero > .hero-spray { animation: fade 1.6s ease 1.1s both; }
+  @media (max-width: 560px) { .hero { padding-top: 78px; } }
+
+  /* Tela de abertura */
+  html.locked, html.locked body { overflow: hidden; }
+  .intro {
+    position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; overflow: hidden;
+    padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(16px, env(safe-area-inset-left, 0px));
+  }
+  .curtain { position: absolute; top: 0; bottom: 0; width: 50.3%; background: var(--ink); transition: transform 0.95s cubic-bezier(0.77, 0, 0.18, 1) 0.15s; }
+  .curtain.l { left: 0; border-right: 1px solid var(--line); }
+  .curtain.r { right: 0; border-left: 1px solid var(--line); }
+  .intro.open .curtain.l { transform: translateX(-102%); }
+  .intro.open .curtain.r { transform: translateX(102%); }
+  .intro-body { position: relative; z-index: 1; text-align: center; display: grid; justify-items: center; gap: 6px; transition: opacity 0.45s ease, transform 0.6s ease; }
+  .intro.open .intro-body { opacity: 0; transform: scale(1.08); pointer-events: none; }
+  .intro-body > * { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .intro-body > :nth-child(2) { animation-delay: 0.1s; }
+  .intro-body > :nth-child(3) { animation-delay: 0.25s; }
+  .intro-body > :nth-child(4) { animation-delay: 0.4s; }
+  .intro .eyebrow { margin: 0; }
+  .intro .name { font-family: var(--display); font-style: italic; font-weight: 500; font-size: clamp(5.5rem, 26vw, 10rem); line-height: 0.9; letter-spacing: -0.02em; }
+  .intro .xv { font-family: var(--display); font-weight: 700; font-size: clamp(3.4rem, 15vw, 6rem); line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--accent); letter-spacing: 0.08em; }
+  .intro .when { margin: 14px 0 26px; color: var(--muted); letter-spacing: 0.3em; font-size: 0.85rem; text-transform: uppercase; }
+  .open-btn { position: relative; background: transparent; color: var(--text); border: 1px solid var(--accent); border-radius: 999px; padding: 15px 34px; font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; transition: background 0.25s, color 0.25s; }
+  .open-btn::after { content: ""; position: absolute; inset: -1px; border-radius: 999px; border: 1px solid var(--accent); animation: ring 2.2s ease-out infinite; pointer-events: none; }
+  .open-btn:hover, .open-btn:focus-visible { background: var(--accent); color: #0a0a0a; }
+  .confetti { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 101; pointer-events: none; }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  @keyframes ring { from { opacity: 0.7; transform: scale(1); } to { opacity: 0; transform: scale(1.35); } }
+  body.opened .hero > * { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  body.opened .hero > :nth-child(1) { animation-delay: 0.55s; }
+  body.opened .hero > :nth-child(2) { animation-delay: 0.7s; }
+  body.opened .hero > :nth-child(3) { animation-delay: 0.9s; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .curtain, .intro-body { transition-duration: 0.01s !important; transition-delay: 0s !important; }
+  }
+
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .bar { grid-template-columns: 92px minmax(0, 1fr) 58px; }
+  }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><g id="f-flower" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(0)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(36)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(72)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(108)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(144)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(180)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(216)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(252)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(288)" style="fill:var(--ink)"/><path d="M0 0 C -26.68 -12.88 -23.92 -39.56 0 -46 C 23.92 -39.56 26.68 -12.88 0 0Z" transform="rotate(324)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(20)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(60)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(100)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(140)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(180)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(220)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(260)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(300)" style="fill:var(--ink)"/><path d="M0 0 C -21.46 -10.36 -19.24 -31.82 0 -37 C 19.24 -31.82 21.46 -10.36 0 0Z" transform="rotate(340)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(0)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(45)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(90)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(135)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(180)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(225)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(270)" style="fill:var(--ink)"/><path d="M0 0 C -16.24 -7.84 -14.56 -24.08 0 -28 C 14.56 -24.08 16.24 -7.84 0 0Z" transform="rotate(315)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(30)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(90)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(150)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(210)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(270)" style="fill:var(--ink)"/><path d="M0 0 C -11.02 -5.32 -9.88 -16.34 0 -19 C 9.88 -16.34 11.02 -5.32 0 0Z" transform="rotate(330)" style="fill:var(--ink)"/><path d="M0 0 C -6.38 -3.08 -5.72 -9.46 0 -11 C 5.72 -9.46 6.38 -3.08 0 0Z" transform="rotate(0)" style="fill:var(--ink)"/><path d="M0 0 C -6.38 -3.08 -5.72 -9.46 0 -11 C 5.72 -9.46 6.38 -3.08 0 0Z" transform="rotate(72)" style="fill:var(--ink)"/><path d="M0 0 C -6.38 -3.08 -5.72 -9.46 0 -11 C 5.72 -9.46 6.38 -3.08 0 0Z" transform="rotate(144)" style="fill:var(--ink)"/><path d="M0 0 C -6.38 -3.08 -5.72 -9.46 0 -11 C 5.72 -9.46 6.38 -3.08 0 0Z" transform="rotate(216)" style="fill:var(--ink)"/><path d="M0 0 C -6.38 -3.08 -5.72 -9.46 0 -11 C 5.72 -9.46 6.38 -3.08 0 0Z" transform="rotate(288)" style="fill:var(--ink)"/><circle r="3" style="fill:var(--ink)"/></g><g id="f-leaf" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0 C 10 -11 11 -32 0 -50 C -11 -32 -10 -11 0 0Z" style="fill:var(--ink)"/><path d="M0 -3 L0 -41 M0 -14 L6 -22 M0 -14 L-6 -22 M0 -25 L5 -32 M0 -25 L-5 -32"/></g><g id="f-bud" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0 2 C -9 -2 -12 -8 -11 -16 M0 2 C 9 -2 12 -8 11 -16"/><path d="M0 0 C -7 -6 -7 -19 0 -28 C 7 -19 7 -6 0 0Z" style="fill:var(--ink)"/><path d="M0 -4 C -2.5 -11 -2.5 -18 0 -23"/></g></g></defs></svg>
+<noscript><style>.intro { display: none; }</style></noscript>
+<div class="intro" id="intro" role="dialog" aria-label="Convite dos 15 anos da Malu">
+  <div class="curtain l"><svg class="spray" viewBox="0 0 320 380" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M338 -10 C 246 26 112 150 92 352"/><path d="M248.1 45.9 Q 237.4 88.4 271.5 107.4"/><path d="M155.6 156.1 Q 136.9 129.4 94.5 145.3"/><path d="M120.1 230.1 Q 118.0 242.7 149.8 264.7"/></g><use href="#f-leaf" transform="translate(309.3 3.4) rotate(299.6) scale(0.87)"/><use href="#f-leaf" transform="translate(285.1 17.9) rotate(178.6) scale(0.92)"/><use href="#f-leaf" transform="translate(257.4 38.2) rotate(289.3) scale(0.97)"/><use href="#f-leaf" transform="translate(229.6 62.6) rotate(168.1) scale(0.99)"/><use href="#f-leaf" transform="translate(196.6 98.0) rotate(277.8) scale(1.00)"/><use href="#f-leaf" transform="translate(166.0 139.5) rotate(155.2) scale(0.98)"/><use href="#f-leaf" transform="translate(138.8 186.9) rotate(264.4) scale(0.93)"/><use href="#f-leaf" transform="translate(116.4 240.2) rotate(141.2) scale(0.85)"/><use href="#f-leaf" transform="translate(101.3 293.8) rotate(250.5) scale(0.77)"/><use href="#f-bud" transform="translate(271.5 107.4) rotate(119.1) scale(0.90)"/><use href="#f-bud" transform="translate(94.5 145.3) rotate(249.4) scale(0.90)"/><use href="#f-bud" transform="translate(149.8 264.7) rotate(124.6) scale(0.90)"/><use href="#f-flower" transform="translate(217.4 74.8) rotate(12.0) scale(1.00)"/><use href="#f-flower" transform="translate(134.4 196.2) rotate(40.0) scale(0.74)"/><use href="#f-flower" transform="translate(94.1 334.0) rotate(0.0) scale(0.50)"/></svg></div>
+  <div class="curtain r"><svg class="spray" viewBox="0 0 320 380" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M338 -10 C 246 26 112 150 92 352"/><path d="M248.1 45.9 Q 237.4 88.4 271.5 107.4"/><path d="M155.6 156.1 Q 136.9 129.4 94.5 145.3"/><path d="M120.1 230.1 Q 118.0 242.7 149.8 264.7"/></g><use href="#f-leaf" transform="translate(309.3 3.4) rotate(299.6) scale(0.87)"/><use href="#f-leaf" transform="translate(285.1 17.9) rotate(178.6) scale(0.92)"/><use href="#f-leaf" transform="translate(257.4 38.2) rotate(289.3) scale(0.97)"/><use href="#f-leaf" transform="translate(229.6 62.6) rotate(168.1) scale(0.99)"/><use href="#f-leaf" transform="translate(196.6 98.0) rotate(277.8) scale(1.00)"/><use href="#f-leaf" transform="translate(166.0 139.5) rotate(155.2) scale(0.98)"/><use href="#f-leaf" transform="translate(138.8 186.9) rotate(264.4) scale(0.93)"/><use href="#f-leaf" transform="translate(116.4 240.2) rotate(141.2) scale(0.85)"/><use href="#f-leaf" transform="translate(101.3 293.8) rotate(250.5) scale(0.77)"/><use href="#f-bud" transform="translate(271.5 107.4) rotate(119.1) scale(0.90)"/><use href="#f-bud" transform="translate(94.5 145.3) rotate(249.4) scale(0.90)"/><use href="#f-bud" transform="translate(149.8 264.7) rotate(124.6) scale(0.90)"/><use href="#f-flower" transform="translate(217.4 74.8) rotate(12.0) scale(1.00)"/><use href="#f-flower" transform="translate(134.4 196.2) rotate(40.0) scale(0.74)"/><use href="#f-flower" transform="translate(94.1 334.0) rotate(0.0) scale(0.50)"/></svg></div>
+  <div class="intro-body">
+    <p class="eyebrow">Você está convidado</p>
+    <span class="name">Malu</span>
+    <span class="xv">XV</span>
+    <p class="when">13 · 02 · 2027</p>
+    <button class="open-btn" id="open-btn" type="button">Abrir convite</button>
+  </div>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Convite &middot; Quinze anos</p>
+    <h1 class="title"><span class="name">Malu</span><span class="xv">XV</span></h1>
+    <div class="hero-grid">
+      <div>
+        <p class="invite">Com muita alegria, convido você para celebrar comigo um momento muito especial da minha vida: meus 15 anos!</p>
+        <p class="invite">Será uma alegria ter você comigo nessa ocasião tão especial!</p>
+      </div>
+      <div class="count" id="count" aria-label="Contagem regressiva para a festa">
+        <div><b id="cd-d">--</b><span>dias</span></div>
+        <div><b id="cd-h">--</b><span>horas</span></div>
+        <div><b id="cd-m">--</b><span>min</span></div>
+        <div><b id="cd-s">--</b><span>seg</span></div>
+        <p class="count-note" id="cd-note">Sábado, 13 de fevereiro de 2027, às 20h30</p>
+      </div>
+    </div>
+    <svg class="spray hero-spray" viewBox="0 0 320 380" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M338 -10 C 246 26 112 150 92 352"/><path d="M248.1 45.9 Q 237.4 88.4 271.5 107.4"/><path d="M155.6 156.1 Q 136.9 129.4 94.5 145.3"/><path d="M120.1 230.1 Q 118.0 242.7 149.8 264.7"/></g><use href="#f-leaf" transform="translate(309.3 3.4) rotate(299.6) scale(0.87)"/><use href="#f-leaf" transform="translate(285.1 17.9) rotate(178.6) scale(0.92)"/><use href="#f-leaf" transform="translate(257.4 38.2) rotate(289.3) scale(0.97)"/><use href="#f-leaf" transform="translate(229.6 62.6) rotate(168.1) scale(0.99)"/><use href="#f-leaf" transform="translate(196.6 98.0) rotate(277.8) scale(1.00)"/><use href="#f-leaf" transform="translate(166.0 139.5) rotate(155.2) scale(0.98)"/><use href="#f-leaf" transform="translate(138.8 186.9) rotate(264.4) scale(0.93)"/><use href="#f-leaf" transform="translate(116.4 240.2) rotate(141.2) scale(0.85)"/><use href="#f-leaf" transform="translate(101.3 293.8) rotate(250.5) scale(0.77)"/><use href="#f-bud" transform="translate(271.5 107.4) rotate(119.1) scale(0.90)"/><use href="#f-bud" transform="translate(94.5 145.3) rotate(249.4) scale(0.90)"/><use href="#f-bud" transform="translate(149.8 264.7) rotate(124.6) scale(0.90)"/><use href="#f-flower" transform="translate(217.4 74.8) rotate(12.0) scale(1.00)"/><use href="#f-flower" transform="translate(134.4 196.2) rotate(40.0) scale(0.74)"/><use href="#f-flower" transform="translate(94.1 334.0) rotate(0.0) scale(0.50)"/></svg>
+  </header>
+
+  <section class="info" aria-label="Informações da festa">
+    <div>
+      <h2>Quando</h2>
+      <p class="big">13 de fevereiro de 2027</p>
+      <p class="small">Sábado, às 20h30</p>
+    </div>
+    <div>
+      <h2>Onde</h2>
+      <p class="big">Buffet Bertolazzi</p>
+      <p class="small">Av. Nova Cantareira, 4635, Barro Branco<br>
+        <a href="https://www.google.com/maps/search/?api=1&query=Buffet+Bertolazzi+Av.+Nova+Cantareira+4635+Barro+Branco" target="_blank" rel="noopener">Abrir no mapa</a></p>
+    </div>
+    <div>
+      <h2>Traje</h2>
+      <p class="big">Social fino, preto</p>
+      <p class="small">Todos de preto para a noite da Malu.</p>
+    </div>
+  </section>
+
+  <div class="divider"><svg viewBox="0 0 640 90" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M14 45 H226 M414 45 H626"/><circle cx="8" cy="45" r="2.2"/><circle cx="632" cy="45" r="2.2"/></g><use href="#f-leaf" transform="translate(236.0 45.0) rotate(240.0) scale(0.50)"/><use href="#f-leaf" transform="translate(236.0 45.0) rotate(300.0) scale(0.50)"/><use href="#f-leaf" transform="translate(404.0 45.0) rotate(120.0) scale(0.50)"/><use href="#f-leaf" transform="translate(404.0 45.0) rotate(60.0) scale(0.50)"/><use href="#f-bud" transform="translate(272.0 45.0) rotate(270.0) scale(0.55)"/><use href="#f-bud" transform="translate(368.0 45.0) rotate(90.0) scale(0.55)"/><use href="#f-flower" transform="translate(320.0 45.0) rotate(0.0) scale(0.78)"/></svg></div>
+
+  <section class="section" id="confirmar" aria-labelledby="h-rsvp">
+    <h2 id="h-rsvp">Confirme sua presença</h2>
+    <p class="lead">Responda ao formulário e conte para a Malu se você vai ou não à festa.</p>
+    <a class="btn btn-lg" href="https://forms.gle/BAcNM4jjAyrjALSPA" target="_blank" rel="noopener">Confirmar presença</a>
+    <p class="rsvp-note">A entrada será permitida exclusivamente aos convidados cujos nomes constem na lista. Agradecemos a compreensão!</p>
+  </section>
+
+  <footer class="foot"><svg class="mini" viewBox="-30 -30 60 60" aria-hidden="true" focusable="false"><use href="#f-flower" transform="translate(0.0 0.0) rotate(0.0) scale(0.60)"/></svg>Malu XV Anos &middot; 13/02/2027 &middot; Buffet Bertolazzi</footer>
+</div>
+
+<script>
+(function () {
+  document.documentElement.classList.add("locked");
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* Contagem regressiva: 13/02/2027 20:30 em Brasília (UTC-3) */
+  var EVENT = new Date("2027-02-13T20:30:00-03:00").getTime();
+  function pad(n) { return String(n).padStart(2, "0"); }
+  function tick() {
+    var diff = EVENT - Date.now();
+    if (diff <= 0) {
+      ["cd-d", "cd-h", "cd-m", "cd-s"].forEach(function (id) { $(id).textContent = "00"; });
+      $("cd-note").textContent = "A festa da Malu começou. Aproveite a noite!";
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    $("cd-d").textContent = Math.floor(s / 86400);
+    $("cd-h").textContent = pad(Math.floor((s % 86400) / 3600));
+    $("cd-m").textContent = pad(Math.floor((s % 3600) / 60));
+    $("cd-s").textContent = pad(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  /* Abertura do convite */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function confetti() {
+    if (reduce) return;
+    var cv = $("confetti"), ctx = cv.getContext("2d");
+    if (!ctx) return;
+    var dpr = window.devicePixelRatio || 1;
+    var w = cv.width = Math.round(window.innerWidth * dpr);
+    var h = cv.height = Math.round(window.innerHeight * dpr);
+    var cols = ["#ffffff", "#d0d0d0", "#8a8a8a"];
+    var ps = [];
+    for (var i = 0; i < 150; i++) {
+      ps.push({
+        x: w / 2, y: h * 0.62,
+        vx: (Math.random() - 0.5) * 18 * dpr, vy: (-Math.random() * 16 - 6) * dpr,
+        s: (5 + Math.random() * 7) * dpr, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4,
+        c: cols[i % 3]
+      });
+    }
+    var t0 = performance.now(), DUR = 2800;
+    function frame(t) {
+      var k = t - t0;
+      ctx.clearRect(0, 0, w, h);
+      ps.forEach(function (p) {
+        p.vy += 0.35 * dpr; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        ctx.save();
+        ctx.translate(p.x, p.y); ctx.rotate(p.r);
+        ctx.globalAlpha = Math.max(0, 1 - k / DUR);
+        ctx.fillStyle = p.c;
+        ctx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2);
+        ctx.restore();
+      });
+      if (k < DUR) requestAnimationFrame(frame); else ctx.clearRect(0, 0, w, h);
+    }
+    requestAnimationFrame(frame);
+  }
+  $("open-btn").addEventListener("click", function () {
+    var intro = $("intro");
+    intro.classList.add("open");
+    document.body.classList.add("opened");
+    confetti();
+    setTimeout(function () {
+      intro.hidden = true;
+      document.documentElement.classList.remove("locked");
+      window.scrollTo(0, 0);
+    }, reduce ? 150 : 1200);
+  });
+  try { $("open-btn").focus({ preventScroll: true }); } catch (e) {}
+})();
+</script>
+
+</body></html>
